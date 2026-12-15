@@ -548,6 +548,44 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
  .hx-g{top:12px}
 }
 @media (min-width:721px) and (max-width:1100px){.hx-vid{position:relative;height:440px;z-index:0}}
+
+/* added CTAs */
+.hx-g{padding:12px 18px}
+.hx-wa{display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:#E3EAF7;font-weight:700;font-size:15px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:2px}
+.hx-wa svg{color:#25D366;font-size:19px}.hx-wa:hover{color:var(--lime)}
+.sv-cta{margin-top:34px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:24px 28px;border-radius:24px;background:var(--sage)}
+.sv-cta b{display:block;font:600 21px/1.2 var(--serif);color:var(--forest)}
+.sv-cta span{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+.sv-cta-b,.wy-btns,.fq-btns,.ab-tb{display:flex;gap:10px;flex-wrap:wrap}
+.fq-btns{justify-content:center;margin-top:14px}.fqs-head .fq-btns .b{margin-top:0}
+.ba-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.rvw-nav{align-items:center;flex-wrap:wrap}.rvw-nav .b{margin-left:6px}
+.rvw-all{display:block;margin:-12px 0 24px;color:var(--lime);font-weight:700;text-decoration:none;font-size:15px}
+.rvw-all svg{vertical-align:-2px;margin-left:4px}
+.band{padding:0 0 10px;margin-top:-1px}
+.band-in{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-top:110px;padding:44px 48px;border-radius:32px;background:var(--lime)}
+.band-in .h{font-size:clamp(28px,3.4vw,44px);color:var(--forest)}.band-in .h em{color:var(--green)}
+.band-in p{color:#2B3550;margin-top:10px;font-size:16px}
+.band-in .tag.dk{background:rgba(11,27,63,.1);color:var(--forest)}.band-in .tag.dk svg{color:var(--forest)}
+.band-b{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+.wa-b2{background:#25D366;color:#fff}.wa-b2:hover{background:var(--forest)}
+.band-sp{position:absolute;color:#fff;opacity:.55;animation:tw 3.4s ease-in-out infinite}
+.band-sp.a{right:40%;top:16px;font-size:30px}.band-sp.b{right:3%;bottom:14px;font-size:22px;animation-delay:-1.6s}
+.cv-btn{margin-top:16px;width:100%}
+@media (max-width:720px){.band-in{padding:30px 22px;margin-top:72px}.band-b .b,.sv-cta-b .b,.wy-btns .b,.ab-tb .b,.fq-btns .b{flex:1 1 100%}.sv-cta{padding:22px}.rvw-nav .b{margin:10px 0 0;flex:1 1 100%}.cv-btn{margin-top:14px}}
+.ba-cmp{aspect-ratio:4/5}
+
+/* satisfaction seal */
+.seal-b .burst{transform-origin:100px 100px;animation:sp 40s linear infinite}
+.seal-b .st{font:800 15.5px var(--sans);letter-spacing:.12em;fill:#fff}
+.seal-b .sn{font:700 33px var(--serif);fill:#fff;letter-spacing:-.02em}
+.wy-seal{animation:none;width:140px;height:140px;right:-30px;top:-30px}
+.hx-seal{position:absolute;right:40px;bottom:36px;width:150px;height:150px;z-index:2;filter:drop-shadow(0 14px 24px rgba(0,0,0,.35))}
+.hx-seal.rv{transform:scale(.6) rotate(-20deg)}.hx-seal.rv.in{transform:none;transition:transform 1s cubic-bezier(.3,1.5,.5,1) .4s,opacity .6s .4s}
+.qz-seal{position:absolute;right:-34px;top:-44px;width:112px;height:112px;z-index:2;filter:drop-shadow(0 12px 20px rgba(0,0,0,.35));transform:rotate(10deg)}
+@media (max-width:1100px){.hx-seal{width:112px;height:112px;right:20px;bottom:auto;top:300px}}
+@media (min-width:721px) and (max-width:1100px){.hx-seal{top:310px}}
+@media (max-width:720px){.hx-seal{width:92px;height:92px;right:12px;top:196px}.wy-seal{width:96px;height:96px;right:-4px;top:-28px}.qz-seal{width:84px;height:84px;right:-8px;top:-40px}}
 </style>
 </head>
 <body>
@@ -577,6 +615,7 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
   <symbol id="i-store" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 9 5.5 4h13L20 9M4 9h16v1.5a2.7 2.7 0 0 1-5.3 0 2.7 2.7 0 0 1-5.4 0 2.7 2.7 0 0 1-5.3 0V9ZM5 12.5V20h14v-7.5M10 20v-4.5h4V20"/></symbol>
   <symbol id="i-cone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9.5 3h5l5 17h-15l5-17ZM7.4 10h9.2M5.9 15h12.2M2.5 20h19"/></symbol>
   <symbol id="i-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M2.5 6h11v10h-11zM13.5 9.5h4l3 3.5V16h-7"/><circle cx="6.5" cy="17.5" r="2" fill="#fff" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="17.5" r="2" fill="#fff" stroke="currentColor" stroke-width="2"/></symbol>
+  
   <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.9a8.1 8.1 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8.1 8.1 0 1 1 12 20.1Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.2Z"/></symbol>
 </svg>
 
@@ -614,6 +653,7 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
       <div class="hx-btns rv d3"><a class="b b-lime b-xl" href="#quote">Book Now <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="b b-glass b-xl" href="tel:+14377663113"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call +1 (437) 766-3113</a></div>
       <ul class="hx-ticks rv d3"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Fully insured &amp; background-checked</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Eco-friendly, non-toxic products</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>100% satisfaction guarantee</li></ul>
     </div>
+    <svg class="hx-seal seal-b rv d3" viewBox="0 0 200 200" role="img" aria-label="100% satisfaction guaranteed"><defs><linearGradient id="s2g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE27A"/><stop offset="1" stop-color="#F5B81F"/></linearGradient><linearGradient id="s2b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D6BEA"/><stop offset="1" stop-color="#1E3FA8"/></linearGradient><path id="s2t" d="M42 100a58 58 0 0 1 116 0"/><path id="s2u" d="M30 100a70 70 0 0 0 140 0"/></defs><g class="burst"><polygon points="100.0,2.0 107.6,13.3 117.0,3.5 122.5,16.0 133.5,7.9 136.8,21.2 149.0,15.1 149.9,28.7 163.0,24.9 161.5,38.5 175.1,37.0 171.3,50.1 184.9,51.0 178.8,63.2 192.1,66.5 184.0,77.5 196.5,83.0 186.7,92.4 198.0,100.0 186.7,107.6 196.5,117.0 184.0,122.5 192.1,133.5 178.8,136.8 184.9,149.0 171.3,149.9 175.1,163.0 161.5,161.5 163.0,175.1 149.9,171.3 149.0,184.9 136.8,178.8 133.5,192.1 122.5,184.0 117.0,196.5 107.6,186.7 100.0,198.0 92.4,186.7 83.0,196.5 77.5,184.0 66.5,192.1 63.2,178.8 51.0,184.9 50.1,171.3 37.0,175.1 38.5,161.5 24.9,163.0 28.7,149.9 15.1,149.0 21.2,136.8 7.9,133.5 16.0,122.5 3.5,117.0 13.3,107.6 2.0,100.0 13.3,92.4 3.5,83.0 16.0,77.5 7.9,66.5 21.2,63.2 15.1,51.0 28.7,50.1 24.9,37.0 38.5,38.5 37.0,24.9 50.1,28.7 51.0,15.1 63.2,21.2 66.5,7.9 77.5,16.0 83.0,3.5 92.4,13.3" fill="url(#s2g)"/></g><circle cx="100" cy="100" r="81" fill="#0B1B3F"/><circle cx="100" cy="100" r="76" fill="none" stroke="#FFD84A" stroke-width="1.5" stroke-dasharray="2 4"/><text class="st" font-size="15.5"><textPath href="#s2t" startOffset="50%" text-anchor="middle">SATISFACTION</textPath></text><text class="st" font-size="15.5"><textPath href="#s2u" startOffset="50%" text-anchor="middle">GUARANTEED</textPath></text><path fill="#FFD84A" d="M27 100l3 -6 3 6 -3 6z"/><path fill="#FFD84A" d="M167 100l3 -6 3 6 -3 6z"/><circle cx="100" cy="100" r="45" fill="url(#s2b)" stroke="#fff" stroke-width="3"/><path fill="#FFD84A" d="M100 64l2.6 7.4 7.4 2.6-7.4 2.6-2.6 7.4-2.6-7.4-7.4-2.6 7.4-2.6z"/><text x="100" y="117" text-anchor="middle" class="sn">100%</text></svg>
     <a class="hx-g rv d3" href="https://wa.me/14377663113" target="_blank" rel="noopener"><span class="wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><span><b>Book on WhatsApp</b><small>Quick replies, Mon to Sat</small></span></a>
   </div>
 </section>
@@ -638,7 +678,8 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
     <article class="sc rv d2"><a href="#quote" data-svc="Carpet shampoo"><div class="sc-img"><img src="https://sparksandshinecleaning.com/admin/gallery/images/IMG-20251016-WA0005.jpg" alt="Freshly cleaned stairs" loading="lazy" width="1200" height="1600"><span class="sc-ic"><svg aria-hidden="true"><use href="#i-drop"/></svg></span></div><div class="sc-body"><b>Carpet Shampoo</b><p>Deep clean carpets to remove dirt, stains, and odors using professional-grade products.</p><span class="sc-more">Book now <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></article>
     <article class="sc rv d3"><a href="#quote" data-svc="Exterior cleaning"><div class="sc-img"><img src="https://sparksandshinecleaning.com/admin/gallery/images/IMG-20251016-WA0024.jpg" alt="Sparkling clean result" loading="lazy" width="1200" height="1600"><span class="sc-ic"><svg aria-hidden="true"><use href="#i-sun"/></svg></span></div><div class="sc-body"><b>Exterior Cleaning</b><p>Sweep, wash, and tidy outdoor areas like garages, balconies, and patios for a welcoming look.</p><span class="sc-more">Book now <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></article>
   </div>
-  <div class="w"><div class="sv-bar"><span id="svBar"></span></div></div>
+  <div class="w"><div class="sv-bar"><span id="svBar"></span></div>
+  <div class="sv-cta rv"><div><b>Not sure which service you need?</b><span>Call us or request a quote and we&rsquo;ll take care of the details.</span></div><div class="sv-cta-b"><a class="b b-dark" href="#quote">Get a Quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="b b-line2" href="tel:+14377663113"><svg aria-hidden="true"><use href="#i-phone"/></svg>+1 (437) 766-3113</a></div></div></div>
 </section>
 
 <section class="pr" id="work" aria-labelledby="pr-h"><div class="w">
@@ -652,13 +693,13 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
     <figure class="ba rv d1" style="margin:0"><div class="ba-cmp"><img src="https://sparksandshinecleaning.com/admin/gallery/images/IMG-20251016-WA0015.jpg" alt="Bathroom vanity after cleaning" loading="lazy"><img class="bf" src="https://sparksandshinecleaning.com/admin/gallery/images/IMG-20251016-WA0016.jpg" alt="Cluttered bathroom vanity before cleaning" loading="lazy"><span class="ba-lb l">Before</span><span class="ba-lb r">After</span><span class="ba-line"><span class="ba-knob"><svg aria-hidden="true"><use href="#i-lr"/></svg></span></span><input type="range" min="0" max="100" value="50" aria-label="Before and after slider, bathroom vanity"></div><figcaption><b>Bathroom vanity</b></figcaption></figure>
     <figure class="ba rv d2" style="margin:0"><div class="ba-cmp"><img src="https://sparksandshinecleaning.com/admin/gallery/images/IMG-20251016-WA0024.jpg" alt="Fridge interior after cleaning" loading="lazy"><img class="bf" src="https://sparksandshinecleaning.com/admin/gallery/images/IMG-20251016-WA0013.jpg" alt="Stained fridge interior before cleaning" loading="lazy"><span class="ba-lb l">Before</span><span class="ba-lb r">After</span><span class="ba-line"><span class="ba-knob"><svg aria-hidden="true"><use href="#i-lr"/></svg></span></span><input type="range" min="0" max="100" value="50" aria-label="Before and after slider, fridge"></div><figcaption><b>Fridge interior</b></figcaption></figure>
   </div>
-  <div class="ba-cta rv"><a class="b b-dark" href="https://sparksandshinecleaning.com/gallery/">View the full gallery <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  <div class="ba-cta rv"><a class="b b-lime" href="#quote">Book Now <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="b b-dark" href="https://sparksandshinecleaning.com/gallery/">View the full gallery <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
 </div></section>
 
 <section class="wy" aria-labelledby="wy-h"><div class="w wy-g">
   <div class="wy-pic rv">
     <picture><img src="https://sparksandshinecleaning.com/admin/gallery/images/IMG-20251016-WA0015.jpg" alt="Bathroom cleaned by Sparks &amp; Shine" width="1200" height="1600" loading="lazy"></picture>
-    <svg class="wy-seal" viewBox="0 0 120 120" role="img" aria-label="100% satisfaction guarantee"><defs><path id="sealc" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="58" fill="#FFD84A"/><circle cx="60" cy="60" r="31" fill="#0B1B3F"/><text><textPath href="#sealc">100% SATISFACTION &#8226; GUARANTEED &#8226;</textPath></text><path fill="#FFD84A" d="M60 41l3.6 10.7L74.3 55l-10.7 3.6L60 69.3l-3.6-10.7L45.7 55l10.7-3.3L60 41Z"/><text x="60" y="80" text-anchor="middle" style="font-size:9px;letter-spacing:.08em;fill:#fff">100%</text></svg>
+    <svg class="wy-seal seal-b" viewBox="0 0 200 200" role="img" aria-label="100% satisfaction guaranteed"><defs><linearGradient id="s1g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE27A"/><stop offset="1" stop-color="#F5B81F"/></linearGradient><linearGradient id="s1b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D6BEA"/><stop offset="1" stop-color="#1E3FA8"/></linearGradient><path id="s1t" d="M42 100a58 58 0 0 1 116 0"/><path id="s1u" d="M30 100a70 70 0 0 0 140 0"/></defs><g class="burst"><polygon points="100.0,2.0 107.6,13.3 117.0,3.5 122.5,16.0 133.5,7.9 136.8,21.2 149.0,15.1 149.9,28.7 163.0,24.9 161.5,38.5 175.1,37.0 171.3,50.1 184.9,51.0 178.8,63.2 192.1,66.5 184.0,77.5 196.5,83.0 186.7,92.4 198.0,100.0 186.7,107.6 196.5,117.0 184.0,122.5 192.1,133.5 178.8,136.8 184.9,149.0 171.3,149.9 175.1,163.0 161.5,161.5 163.0,175.1 149.9,171.3 149.0,184.9 136.8,178.8 133.5,192.1 122.5,184.0 117.0,196.5 107.6,186.7 100.0,198.0 92.4,186.7 83.0,196.5 77.5,184.0 66.5,192.1 63.2,178.8 51.0,184.9 50.1,171.3 37.0,175.1 38.5,161.5 24.9,163.0 28.7,149.9 15.1,149.0 21.2,136.8 7.9,133.5 16.0,122.5 3.5,117.0 13.3,107.6 2.0,100.0 13.3,92.4 3.5,83.0 16.0,77.5 7.9,66.5 21.2,63.2 15.1,51.0 28.7,50.1 24.9,37.0 38.5,38.5 37.0,24.9 50.1,28.7 51.0,15.1 63.2,21.2 66.5,7.9 77.5,16.0 83.0,3.5 92.4,13.3" fill="url(#s1g)"/></g><circle cx="100" cy="100" r="81" fill="#0B1B3F"/><circle cx="100" cy="100" r="76" fill="none" stroke="#FFD84A" stroke-width="1.5" stroke-dasharray="2 4"/><text class="st" font-size="15.5"><textPath href="#s1t" startOffset="50%" text-anchor="middle">SATISFACTION</textPath></text><text class="st" font-size="15.5"><textPath href="#s1u" startOffset="50%" text-anchor="middle">GUARANTEED</textPath></text><path fill="#FFD84A" d="M27 100l3 -6 3 6 -3 6z"/><path fill="#FFD84A" d="M167 100l3 -6 3 6 -3 6z"/><circle cx="100" cy="100" r="45" fill="url(#s1b)" stroke="#fff" stroke-width="3"/><path fill="#FFD84A" d="M100 64l2.6 7.4 7.4 2.6-7.4 2.6-2.6 7.4-2.6-7.4-7.4-2.6 7.4-2.6z"/><text x="100" y="117" text-anchor="middle" class="sn">100%</text></svg>
     <div class="wy-pts">
       <span><svg aria-hidden="true"><use href="#i-home"/></svg><b>Homes</b><small>Recurring weekly or biweekly cleans.</small></span>
       <span><svg aria-hidden="true"><use href="#i-building"/></svg><b>Offices</b><small>Daily, weekly, or monthly cleans.</small></span>
@@ -670,7 +711,7 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
     <h2 class="h rv d1" id="wy-h">The best choice for your <em>cleaning needs</em></h2>
     <p class="rv d2">At Sparks &amp; Shine, we don&rsquo;t just clean, we care. Here&rsquo;s what you get when you book with us:</p>
     <div class="ft2s rv d2" id="ft2s"><button class="ft2 on" data-i="0"><span><svg aria-hidden="true"><use href="#i-shield"/></svg></span><b>Trusted &amp; Reliable</b><p>Fully insured and background-checked professionals you can trust in your space.</p><i></i></button><button class="ft2" data-i="1"><span><svg aria-hidden="true"><use href="#i-leafy"/></svg></span><b>Eco-Friendly</b><p>We use environmentally safe cleaning products that are effective and non-toxic.</p><i></i></button><button class="ft2" data-i="2"><span><svg aria-hidden="true"><use href="#i-calendar"/></svg></span><b>Flexible Scheduling</b><p>Book services at your convenience with our easy online scheduling system.</p><i></i></button><button class="ft2" data-i="3"><span><svg aria-hidden="true"><use href="#i-redo"/></svg></span><b>Quality Guaranteed</b><p>100% satisfaction guarantee with our professional cleaning services.</p><i></i></button></div>
-    <a class="b b-dark rv d3" href="#quote">Book your clean <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <div class="wy-btns rv d3"><a class="b b-dark" href="#quote">Book your clean <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="b b-line2" href="tel:+14377663113"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call us</a></div>
   </div>
 </div></section>
 
@@ -680,7 +721,7 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
       <span class="tag dk rv"><svg aria-hidden="true"><use href="#i-sparkle"/></svg>Testimonials</span>
       <h2 class="h rv d1" id="rvw-h">What our <em>clients say</em></h2>
       <a class="rvw-g-badge rv d2" href="https://sparksandshinecleaning.com/reviews/"><span class="qi" aria-hidden="true">&ldquo;</span><span><b>View all reviews</b><span style="font-size:13px;color:var(--muted)">From our satisfied customers</span></span></a>
-      <div class="rvw-nav rv d2"><button class="ar" id="rvPrev" aria-label="Previous review"><svg aria-hidden="true"><use href="#i-left"/></svg></button><button class="ar" id="rvNext" aria-label="Next review"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+      <div class="rvw-nav rv d2"><button class="ar" id="rvPrev" aria-label="Previous review"><svg aria-hidden="true"><use href="#i-left"/></svg></button><button class="ar" id="rvNext" aria-label="Next review"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button><a class="b b-lime" href="#quote">Book Now <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
     </div>
     <div class="rvw-r rv d1">
       <span class="rvw-q" aria-hidden="true">&ldquo;</span>
@@ -694,6 +735,12 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
     </div>
   </div>
 </div></section>
+
+<section class="band" aria-label="Book a cleaning"><div class="w"><div class="band-in rv">
+  <svg class="band-sp a" aria-hidden="true"><use href="#i-sparkle"/></svg><svg class="band-sp b" aria-hidden="true"><use href="#i-sparkle"/></svg>
+  <div><span class="tag dk"><svg aria-hidden="true"><use href="#i-sparkle"/></svg>Book today</span><h2 class="h">Ready for a <em>spotless space?</em></h2><p>We don&rsquo;t just clean, we care! Book online, call or message us on WhatsApp.</p></div>
+  <div class="band-b"><a class="b b-dark b-xl" href="#quote">Book Now <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="b b-line2 b-xl" href="tel:+14377663113"><svg aria-hidden="true"><use href="#i-phone"/></svg>+1 (437) 766-3113</a><a class="b b-xl wa-b2" href="https://wa.me/14377663113" target="_blank" rel="noopener"><svg class="wa-ic" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></div>
+</div></div></section>
 
 <section class="cv" id="areas" aria-labelledby="cv-h"><div class="w">
   <div class="cv-frame rv">
@@ -709,6 +756,7 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
         <a class="cc rv d3" href="#quote"><span class="cc-pin"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><span class="cc-t"><b>Okotoks</b><small>Book a clean in Okotoks, AB</small></span><i><svg aria-hidden="true"><use href="#i-arrow"/></svg></i></a>
         <a class="cc rv d3" href="#quote"><span class="cc-pin"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><span class="cc-t"><b>Cochrane</b><small>Book a clean in Cochrane, AB</small></span><i><svg aria-hidden="true"><use href="#i-arrow"/></svg></i></a>
       </div>
+      <a class="b b-lime cv-btn" href="#quote">Book a clean in your area <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
   <div class="cv-hoods rv">
@@ -730,7 +778,7 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
       <div class="rv d1"><span><svg aria-hidden="true"><use href="#i-building"/></svg></span><b>Commercial Cleaning</b><p>Office, restaurant and retail store cleaning.</p></div>
       <div class="rv d2"><span><svg aria-hidden="true"><use href="#i-hammer"/></svg></span><b>Specialty Services</b><p>Post-construction, site clean-up, junk removal, carpet shampoo and exterior cleaning.</p></div>
     </div>
-    <div class="ab-touch rv"><div><b>Get in Touch</b><p>Experience the difference with our expert team. We don&rsquo;t just clean, we care!</p></div><a class="b b-wa" href="https://wa.me/14377663113" target="_blank" rel="noopener"><svg class="wa-ic" aria-hidden="true"><use href="#i-wa"/></svg>Book on WhatsApp</a></div>
+    <div class="ab-touch rv"><div><b>Get in Touch</b><p>Experience the difference with our expert team. We don&rsquo;t just clean, we care!</p></div><div class="ab-tb"><a class="b b-lime" href="#quote">Get a Quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="b b-wa" href="https://wa.me/14377663113" target="_blank" rel="noopener"><svg class="wa-ic" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></div></div>
   </div>
 </div></section>
 
@@ -742,7 +790,7 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
     <ul class="qt-pts rv d2"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Environmentally safe products that are effective and non-toxic.</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Recurring weekly or biweekly cleans, or a one-off deep clean.</li><li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Prefer to talk? Call <a href="tel:+14377663113">+1 (437) 766-3113</a></span></li></ul>
     <div class="qt-contact rv d3"><a href="tel:+14377663113"><svg aria-hidden="true"><use href="#i-phone"/></svg>+1 (437) 766-3113</a><a href="mailto:info@sparksandshinecleaning.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>info@sparksandshinecleaning.com</a><span><svg aria-hidden="true"><use href="#i-calendar"/></svg>Mon to Sat: 8 AM to 8 PM</span></div>
   </div>
-  <div class="qz rv d1" id="qz">
+  <div class="qz rv d1" id="qz"><svg class="qz-seal seal-b" viewBox="0 0 200 200" role="img" aria-label="100% satisfaction guaranteed"><defs><linearGradient id="s3g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE27A"/><stop offset="1" stop-color="#F5B81F"/></linearGradient><linearGradient id="s3b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D6BEA"/><stop offset="1" stop-color="#1E3FA8"/></linearGradient><path id="s3t" d="M42 100a58 58 0 0 1 116 0"/><path id="s3u" d="M30 100a70 70 0 0 0 140 0"/></defs><g class="burst"><polygon points="100.0,2.0 107.6,13.3 117.0,3.5 122.5,16.0 133.5,7.9 136.8,21.2 149.0,15.1 149.9,28.7 163.0,24.9 161.5,38.5 175.1,37.0 171.3,50.1 184.9,51.0 178.8,63.2 192.1,66.5 184.0,77.5 196.5,83.0 186.7,92.4 198.0,100.0 186.7,107.6 196.5,117.0 184.0,122.5 192.1,133.5 178.8,136.8 184.9,149.0 171.3,149.9 175.1,163.0 161.5,161.5 163.0,175.1 149.9,171.3 149.0,184.9 136.8,178.8 133.5,192.1 122.5,184.0 117.0,196.5 107.6,186.7 100.0,198.0 92.4,186.7 83.0,196.5 77.5,184.0 66.5,192.1 63.2,178.8 51.0,184.9 50.1,171.3 37.0,175.1 38.5,161.5 24.9,163.0 28.7,149.9 15.1,149.0 21.2,136.8 7.9,133.5 16.0,122.5 3.5,117.0 13.3,107.6 2.0,100.0 13.3,92.4 3.5,83.0 16.0,77.5 7.9,66.5 21.2,63.2 15.1,51.0 28.7,50.1 24.9,37.0 38.5,38.5 37.0,24.9 50.1,28.7 51.0,15.1 63.2,21.2 66.5,7.9 77.5,16.0 83.0,3.5 92.4,13.3" fill="url(#s3g)"/></g><circle cx="100" cy="100" r="81" fill="#0B1B3F"/><circle cx="100" cy="100" r="76" fill="none" stroke="#FFD84A" stroke-width="1.5" stroke-dasharray="2 4"/><text class="st" font-size="15.5"><textPath href="#s3t" startOffset="50%" text-anchor="middle">SATISFACTION</textPath></text><text class="st" font-size="15.5"><textPath href="#s3u" startOffset="50%" text-anchor="middle">GUARANTEED</textPath></text><path fill="#FFD84A" d="M27 100l3 -6 3 6 -3 6z"/><path fill="#FFD84A" d="M167 100l3 -6 3 6 -3 6z"/><circle cx="100" cy="100" r="45" fill="url(#s3b)" stroke="#fff" stroke-width="3"/><path fill="#FFD84A" d="M100 64l2.6 7.4 7.4 2.6-7.4 2.6-2.6 7.4-2.6-7.4-7.4-2.6 7.4-2.6z"/><text x="100" y="117" text-anchor="middle" class="sn">100%</text></svg>
     <div class="qz-head"><p>Tell us what you need and we&rsquo;ll take care of the details.</p>
       <ol class="qz-steps"><li class="on"><span><svg aria-hidden="true"><use href="#i-home"/></svg></span>Your space</li><li><span><svg aria-hidden="true"><use href="#i-pin"/></svg></span>Where we&rsquo;re cleaning</li><li><span><svg aria-hidden="true"><use href="#i-users"/></svg></span>Let&rsquo;s connect</li></ol>
       <div class="qz-bar"><span id="qzBar"></span></div></div>
@@ -779,7 +827,7 @@ h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
 </div></section>
 
 <section class="fqs" aria-labelledby="fq-h"><div class="w">
-  <div class="fqs-head"><span class="tag dk rv"><svg aria-hidden="true"><use href="#i-sparkle"/></svg>FAQ</span><h2 class="h rv d1" id="fq-h">Frequently Asked <em>Questions</em></h2><a class="b b-line2 rv d2" href="https://sparksandshinecleaning.com/contact/">Still have a question? Contact us <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  <div class="fqs-head"><span class="tag dk rv"><svg aria-hidden="true"><use href="#i-sparkle"/></svg>FAQ</span><h2 class="h rv d1" id="fq-h">Frequently Asked <em>Questions</em></h2><div class="fq-btns rv d2"><a class="b b-dark" href="#quote">Book Now <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="b b-line2" href="https://sparksandshinecleaning.com/contact/">Still have a question? Contact us <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
   <div class="fqs-g">
     <details class="fq rv" open><summary><span>What areas do you serve?</span><i></i></summary><p>We serve Calgary, Airdrie, Chestermere, Okotoks and Cochrane in Alberta.</p></details>
     <details class="fq rv d1"><summary><span>Are your cleaners insured and background-checked?</span><i></i></summary><p>Yes. Our team is made up of fully insured and background-checked professionals you can trust in your space.</p></details>
